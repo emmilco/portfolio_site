@@ -32,30 +32,62 @@
 </head>
 <body>
   <h1>Grask — Privacy Policy</h1>
-  <p class="meta">Effective date: August 15, 2026</p>
+  <p class="meta">Effective date: December 8, 2026</p>
 
   <h2>Summary</h2>
-  <p>Grask stores all your data on your device. Nothing is collected, transmitted, or shared. There are no accounts, servers, analytics, or third parties.</p>
+  <p>Grask works on your device. If iCloud is turned on for Grask, your tasks and your to-do list also sync between your devices through your own private iCloud. The developer cannot access that data, and collects nothing. There is no account of Grask's own, no server run by the developer, no analytics, no advertising, and no tracking.</p>
 
   <h2>What we collect</h2>
-  <p>Nothing. Grask does not collect any personal information, usage data, device identifiers, location, or analytics of any kind.</p>
+  <p>Nothing. The developer does not receive any personal information, usage data, device identifiers, location, or analytics of any kind.</p>
 
-  <h2>What is stored on your device</h2>
-  <p>Grask stores the tasks and notes you create in a database on your device. This data:</p>
+  <h2>What stays on your device</h2>
+  <p>Grask keeps your tasks and your to-do list in a database on your device. These things are never sent anywhere, even when sync is on:</p>
   <ul>
-    <li>Never leaves your device.</li>
-    <li>Is included in your device's standard iCloud or iTunes backups if you have those enabled, and is governed by Apple's privacy terms while there.</li>
-    <li>Is deleted permanently when you uninstall Grask, unless it has been restored from an iOS backup.</li>
+    <li>Your settings, including your theme.</li>
+    <li>Your undo and redo history.</li>
+    <li>Small pieces of state that belong to one device, such as when it last synced, and a reference to the iCloud account its board is synced with, which Grask uses to notice if that account changes.</li>
   </ul>
 
+  <h2>What syncs, and where</h2>
+  <p>Sync is on whenever iCloud is turned on for Grask in your device's iCloud settings. Grask has no sign-up of its own. It uses the iCloud account that is already on your device. Sync was added in version 2; earlier versions do not sync.</p>
+  <p>When sync is on, Grask stores the following in your private iCloud database, which is provided by Apple:</p>
+  <ul>
+    <li>The text of each task, stored in iCloud's encrypted fields.</li>
+    <li>For each task: its color, its position on the board, the times it was created, placed, completed and deleted, and the local date it was completed.</li>
+    <li>Your to-do list: which tasks are on it, and in what order.</li>
+    <li>The version of Grask that last changed each item.</li>
+  </ul>
+  <p>Your private iCloud database is stored by Apple under your Apple Account, and Apple's privacy terms apply to it. The developer cannot access it, and Grask does not send this data anywhere else.</p>
+
+  <h2>Deleted tasks</h2>
+  <p>When you delete a task it disappears from the app, but Grask keeps a record of it: on your device, and in your iCloud if the task had already synced. Grask does not remove these records on its own. A task you delete before it has synced is never uploaded. To remove deleted tasks from iCloud, remove Grask's data from iCloud as described below.</p>
+
+  <h2>Turning sync off</h2>
+  <p>Turn off iCloud for Grask in the iCloud section of your device's settings. Grask then keeps working on that device alone. Turning sync off does not delete what is already in iCloud.</p>
+
+  <h2>Removing your data from iCloud</h2>
+  <p>Your synced data is part of your iCloud storage. You can delete Grask's data from the iCloud storage section of your device's settings, where each app's iCloud data is listed. The developer cannot do this for you, because the developer cannot access your iCloud data.</p>
+
+  <h2>If your iCloud account changes</h2>
+  <p>If the iCloud account on a device changes, Grask pauses sync and asks whether to keep the board on that device and add it to the new account, or clear it from the device and use the new account's board.</p>
+
+  <h2>Uninstalling</h2>
+  <p>Uninstalling Grask removes its data from that device, unless it is restored from a device backup. Data already in iCloud stays there until you remove it. If you reinstall Grask with iCloud on, that data syncs back.</p>
+
+  <h2>Backups</h2>
+  <p>The Grask database on your device is included in your device's standard backups, if you have those turned on, and is governed by Apple's privacy terms while there.</p>
+
+  <h2>Exporting your data</h2>
+  <p>Grask can export your tasks as a file. The file stays wherever you save or send it.</p>
+
   <h2>Third parties</h2>
-  <p>None. Grask does not include any third-party SDKs, analytics libraries, advertising networks, crash reporters, or tracking tools.</p>
+  <p>Grask uses Apple's iCloud to sync, as described above. It includes no third-party SDKs, analytics libraries, advertising networks, crash reporters, or tracking tools.</p>
 
   <h2>Children's privacy</h2>
-  <p>Grask does not collect data from any user, including children. It is safe for all ages under this policy.</p>
+  <p>The developer does not collect data from any user, including children. Synced data goes only to the user's own iCloud account, as described above.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If this policy is updated, the effective date above will change. Because Grask does not collect user data, changes will typically reflect clarifications rather than shifts in practice.</p>
+  <p>If this policy is updated, the effective date above will change.</p>
 
   <h2>Contact</h2>
   <p>Questions about privacy: <a href="mailto:dev@emmilco.com">dev@emmilco.com</a></p>
